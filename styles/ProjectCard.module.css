@@ -1,0 +1,16 @@
+.card {
+  background-color: #f3e5f5; /* light pastel purple */
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem auto;
+  max-width: 400px;
+  box-shadow: 0 2px 5px rgba(75, 46, 131, 0.2);
+}
+
+.card h2 {
+  color: #6a4c93;
+}
+
+.card p {
+  color: #4b2e83;
+}

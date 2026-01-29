@@ -1,0 +1,12 @@
+.header {
+  background-color: #d8bfd8; /* pastel purple */
+  padding: 1rem;
+  text-align: center;
+}
+
+.header a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: #4b2e83;
+  font-weight: bold;
+}
